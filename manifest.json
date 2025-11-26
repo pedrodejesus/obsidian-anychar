@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-anychar",
+  "name": "Anychar",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Anychar allows you to use (almost) any character in note titles.",
+  "author": "Pedro de Jesus",
+  "authorUrl": "https://github.com/pedrodejesus",
+  "isDesktopOnly": false
+}

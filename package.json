@@ -1,0 +1,25 @@
+{
+  "name": "obsidian-anychar",
+  "version": "0.1.0",
+  "description": "Anychar allows you to use (almost) any character in note titles.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "rollup -c --watch",
+    "build": "rollup -c"
+  },
+  "keywords": [
+    "obsidian-plugin"
+  ],
+  "author": "Pedro de Jesus",
+  "license": "MIT",
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "@rollup/plugin-typescript": "^11.0.0",
+    "@types/node": "^18.0.0",
+    "obsidian": "latest",
+    "rollup": "^3.0.0",
+    "tslib": "^2.6.0",
+    "typescript": "^5.0.0"
+  }
+}
